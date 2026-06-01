@@ -1,0 +1,310 @@
+
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Taxi AI</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:#0f172a;
+color:white;
+overflow-x:hidden;
+}
+
+header{
+min-height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+padding:40px;
+background:linear-gradient(135deg,#0f172a,#111827,#1e293b);
+}
+
+.hero{
+max-width:1300px;
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:60px;
+align-items:center;
+}
+
+.hero h1{
+font-size:70px;
+line-height:1.1;
+margin-bottom:20px;
+}
+
+.hero h1 span{
+color:#38bdf8;
+}
+
+.hero p{
+font-size:20px;
+line-height:1.8;
+color:#cbd5e1;
+margin-bottom:30px;
+}
+
+.btns{
+display:flex;
+gap:20px;
+flex-wrap:wrap;
+}
+
+.btn{
+padding:18px 35px;
+border:none;
+border-radius:18px;
+background:#38bdf8;
+color:white;
+font-size:17px;
+cursor:pointer;
+transition:0.3s;
+}
+
+.btn:hover{
+transform:translateY(-5px);
+}
+
+.phone{
+background:#111827;
+padding:25px;
+border-radius:40px;
+box-shadow:0 20px 40px rgba(0,0,0,0.4);
+position:relative;
+}
+
+.screen{
+background:white;
+height:700px;
+border-radius:30px;
+overflow:hidden;
+color:black;
+}
+
+.top{
+background:#38bdf8;
+padding:25px;
+color:white;
+}
+
+.top h2{
+font-size:32px;
+}
+
+.search{
+padding:20px;
+}
+
+.search input{
+width:100%;
+padding:18px;
+border:none;
+border-radius:15px;
+background:#f1f5f9;
+font-size:16px;
+}
+
+.cards{
+padding:20px;
+display:grid;
+gap:20px;
+}
+
+.card{
+background:#f8fafc;
+padding:20px;
+border-radius:20px;
+box-shadow:0 5px 15px rgba(0,0,0,0.08);
+}
+
+.card h3{
+margin-bottom:10px;
+}
+
+.price{
+color:#38bdf8;
+font-size:22px;
+font-weight:700;
+margin-top:10px;
+}
+
+.features{
+padding:100px 8%;
+}
+
+.title{
+text-align:center;
+font-size:55px;
+margin-bottom:60px;
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:30px;
+}
+
+.box{
+background:#111827;
+padding:35px;
+border-radius:25px;
+transition:0.4s;
+}
+
+.box:hover{
+transform:translateY(-10px);
+background:#1e293b;
+}
+
+.box h3{
+margin:15px 0;
+font-size:28px;
+}
+
+.box p{
+color:#cbd5e1;
+line-height:1.8;
+}
+
+footer{
+padding:30px;
+text-align:center;
+background:#020617;
+color:#94a3b8;
+}
+
+@media(max-width:950px){
+
+.hero{
+grid-template-columns:1fr;
+text-align:center;
+}
+
+.hero h1{
+font-size:45px;
+}
+
+.screen{
+height:600px;
+}
+
+}
+</style>
+</head>
+<body>
+
+<header>
+
+<div class="hero">
+
+<div>
+<h1>
+Professional <span>Taxi App</span> Website
+</h1>
+
+<p>
+Zamonaviy va premium taxi platforma. HTML, CSS va JavaScript bilan yaratilgan.
+</p>
+
+<div class="btns">
+<button class="btn" onclick="downloadApp()">Yuklab olish</button>
+<button class="btn">Ko'rish</button>
+</div>
+</div>
+
+<div class="phone">
+<div class="screen">
+
+<div class="top">
+<h2>Taxi AI</h2>
+<p>Fast & Safe Ride</p>
+</div>
+
+<div class="search">
+<input type="text" placeholder="Qayerga bormoqchisiz?">
+</div>
+
+<div class="cards">
+
+<div class="card">
+<h3>🚕 Standard Taxi</h3>
+<p>Oddiy va qulay taxi xizmati.</p>
+<div class="price">25 000 so'm</div>
+</div>
+
+<div class="card">
+<h3>🚘 Premium Taxi</h3>
+<p>Biznes klass premium mashinalar.</p>
+<div class="price">60 000 so'm</div>
+</div>
+
+<div class="card">
+<h3>⚡ Express</h3>
+<p>Eng tez yetib boruvchi xizmat.</p>
+<div class="price">40 000 so'm</div>
+</div>
+
+</div>
+
+</div>
+</div>
+
+</div>
+
+</header>
+
+<section class="features">
+
+<h1 class="title">Nega Biz?</h1>
+
+<div class="grid">
+
+<div class="box">
+<h3>⚡ Tezkor</h3>
+<p>Buyurtma berilgandan keyin tez yetib boradi.</p>
+</div>
+
+<div class="box">
+<h3>🛡 Xavfsiz</h3>
+<p>Professional haydovchilar va xavfsiz xizmat.</p>
+</div>
+
+<div class="box">
+<h3>📱 Zamonaviy</h3>
+<p>Barcha telefon va browserlarda ishlaydi.</p>
+</div>
+
+<div class="box">
+<h3>💳 Online To'lov</h3>
+<p>Click, Payme va Uzcard orqali to'lov.</p>
+</div>
+
+</div>
+
+</section>
+
+<footer>
+© 2026 Taxi AI Premium Platform
+</footer>
+
+<script>
+
+function downloadApp(){
+alert('Taxi App yuklab olinmoqda 🚕');
+}
+[29.05.2026 20:16] Ro'ziqulov Hasan: </script>
+
+</body>
+</html>
+`
